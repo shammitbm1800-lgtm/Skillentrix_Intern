@@ -1,0 +1,24 @@
+IP: 8.8.8.8
+Score: 0
+Status: SAFE
+Country: US
+ISP: Google LLC
+------------------------------
+IP: 1.1.1.1
+Score: 0
+Status: SAFE
+Country: AU
+ISP: APNIC and Cloudflare DNS Resolver project
+------------------------------
+IP: 185.220.101.1
+Score: 100
+Status: MALICIOUS
+Country: DE
+ISP: Artikel10 e.V.
+------------------------------
+IP: 45.155.205.233
+Score: 8
+Status: SUSPICIOUS
+Country: RU
+ISP: Cloud Technologies LLC trading as Cloud.ru
+------------------------------

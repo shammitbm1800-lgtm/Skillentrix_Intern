@@ -1,0 +1,6 @@
+Threat Intelligence Summary
+
+Total IPs Checked: 4
+Safe IPs: 2
+Suspicious IPs: 1
+Malicious IPs: 1
